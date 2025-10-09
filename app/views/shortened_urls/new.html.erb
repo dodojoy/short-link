@@ -1,0 +1,16 @@
+<div class="max-w-md mx-auto mt-12 p-8 bg-white rounded-2xl shadow-xl border border-gray-200">
+  <h1 class="text-3xl font-bold text-gray-800 mb-6 text-center">Novo link</h1>
+
+  <%= form_with(model: @shortened_url, local: true, class: "space-y-6") do |form| %>
+    <div>
+      <%= form.label :original_url, "URL original", class: "block text-gray-700 font-medium mb-2" %>
+      <%= form.text_field :original_url, required: true, placeholder: "Cole sua URL aqui", class: "block w-full px-4 py-3 rounded-lg border border-gray-300 shadow-sm focus:border-blue-500 focus:ring focus:ring-blue-200 focus:outline-none transition" %>
+    </div>
+
+    <%= form.submit "Encurtar", class: "w-full px-6 py-3 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-500 transition-colors shadow-md" %>
+  <% end %>
+
+  <div class="mt-4 text-center">
+    <%= link_to "Voltar para meus links", shortened_urls_path, class: "text-gray-600 hover:text-gray-800 underline" %>
+  </div>
+</div>

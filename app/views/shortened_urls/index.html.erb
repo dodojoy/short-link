@@ -1,0 +1,29 @@
+
+
+<div class="w-3xl mx-auto mt-10 p-6 bg-white rounded-2xl shadow-lg border border-gray-200">
+  <div class="flex justify-between items-center mb-6">
+    <h1 class="text-3xl font-bold text-gray-800">Seus links</h1>
+    <div class="flex gap-3">
+      <%= link_to "Novo link", new_shortened_url_path, class: "px-4 py-2 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-500 transition" %>
+      
+      <%= button_to "Logout", session_path, method: :delete, class: "px-4 py-2 rounded-lg bg-red-600 text-white font-semibold hover:bg-red-500 transition" %>
+    </div>
+  </div>
+
+  <% if @shortened_urls.any? %>
+    <ul class="space-y-4">
+      <% @shortened_urls.each do |url| %>
+        <li class="p-4 bg-gray-50 rounded-lg shadow-sm flex justify-between items-center hover:bg-gray-100 transition">
+          <div class="break-words">
+            <strong class="text-gray-800"><%= url.short_code %></strong>
+          </div>
+          <div class="flex items-center gap-2">
+            <%= link_to redirect_short_url(url.short_code), redirect_short_url(url.short_code), target: "_blank", class: "px-3 py-1 rounded-md bg-green-500 text-white font-medium hover:bg-green-400 transition" %>
+          </div>
+        </li>
+      <% end %>
+    </ul>
+  <% else %>
+    <p class="text-gray-500 text-center mt-6">Você ainda não criou nenhum link.</p>
+  <% end %>
+</div>
