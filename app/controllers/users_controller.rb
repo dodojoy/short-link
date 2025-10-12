@@ -1,6 +1,5 @@
 class UsersController < ApplicationController
   allow_unauthenticated_access
-
   before_action :redirect_if_authenticated, only: [:new, :create]
 
   def new
@@ -10,8 +9,8 @@ class UsersController < ApplicationController
   def create
     @user = User.new(user_params)
     if @user.save
-      session[:user_id] = @user.id
-      redirect_to shortened_urls_path, notice: "User created successfully!"
+      start_new_session_for @user
+      redirect_to after_authentication_url, notice: "User created successfully!"
     else
       flash.now[:alert] = @user.errors.full_messages.join(", ")
       render :new, status: :unprocessable_entity

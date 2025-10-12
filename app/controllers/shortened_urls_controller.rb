@@ -1,5 +1,6 @@
 class ShortenedUrlsController < ApplicationController
-  before_action :authenticate_user!
+  before_action :authenticated?
+  
   def new
     @shortened_url = ShortenedUrl.new
   end

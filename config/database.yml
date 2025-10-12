@@ -19,14 +19,13 @@ default: &default
   # https://guides.rubyonrails.org/configuring.html#database-pooling
   pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
 
-
 development:
   <<: *default
   database: encurtador_development
-  username: postgres
-  password: postgres
-  host: 127.0.0.1
-  port: 5432
+  # username: postgres
+  # password: postgres
+  # host: 127.0.0.1
+  # port: 5432
 
   # The specified database role being used to connect to PostgreSQL.
   # To create additional roles in PostgreSQL see `$ createuser --help`.
