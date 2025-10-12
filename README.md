@@ -1,9 +1,9 @@
 # Short-Link
 
 <div align="center">
-  <video src="public/demonstration.gif" controls width="800"></video>
+  <img src="public/demonstration.gif" alt="Demonstração do aplicativo" width="800" />
   <p>
-    If the video doesn't load in your viewer, <a href="public/demonstration.gif">click here to open/download</a>.
+    Se a imagem/GIF não carregar, <a href="public/demonstration.gif">clique aqui para abrir/baixar</a>.
   </p>
   <hr/>
   
