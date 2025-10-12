@@ -1,9 +1,9 @@
 # Short-Link
 
 <div align="center">
-  <video src="app/assets/videos/demonstracao.mp4" controls width="800"></video>
+  <video src="public/demonstration.gif" controls width="800"></video>
   <p>
-    If the video doesn't load in your viewer, <a href="app/assets/videos/demonstracao.mp4">click here to open/download</a>.
+    If the video doesn't load in your viewer, <a href="public/demonstration.gif">click here to open/download</a>.
   </p>
   <hr/>
   
