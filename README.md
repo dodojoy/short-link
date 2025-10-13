@@ -1,10 +1,7 @@
 # Short-Link
 
 <div align="center">
-  <img src="public/demonstration.gif" alt="Demonstração do aplicativo" width="800" />
-  <p>
-    Se a imagem/GIF não carregar, <a href="public/demonstration.gif">clique aqui para abrir/baixar</a>.
-  </p>
+  <img src="public/demonstration.gif" alt="Prévia da demonstração" width="800" />
   <hr/>
   
 </div>
